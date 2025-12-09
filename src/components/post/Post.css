@@ -1,11 +1,122 @@
-.icon{
-    width: 20px;
-    margin-right: 400px;
+.post-card {
+    width: 100%;
+    max-width: 550px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-bottom: 5px;
 }
+
+.post-content {
+    padding: 0 0 10px 0;
+}
+
+.post-media-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin: 0;
+    padding: 0;
+}
+
+.icon{
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+}
+
+.like-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    margin: 0;
+    transition: transform 0.1s ease;
+}
+
+.like-button:hover {
+    transform: scale(1.03);
+}
+
+.post-actions {
+    padding: 5px 15px; /* Adiciona espaçamento nas laterais */
+    align-items: center;
+    border-top: 1px solid #f0f2f5; /* Separador sutil */
+    margin-top: 5px;
+}
+
+.like-count {
+    color: #606770 !important;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+    padding: 0;
+}
+
+.comment-section {
+    padding: 0 15px;
+    margin-top: 10px;
+}
+
+.comment-text {
+    background-color: #f0f2f5 !important;
+    border-radius: 18px;
+    padding: 6px 12px !important;
+    margin: 4px 0 !important;
+    font-size: 13px !important;
+    color: #050505 !important;
+    line-height: 1.4;
+    width: fit-content;
+}
+
+.comment-input-area {
+    padding: 10px 15px 0 15px;
+}
+
+.input-field {
+    flex-grow: 1;
+    border: none;
+    background-color: #f0f2f5;
+    border-radius: 20px;
+    padding: 10px 15px;
+    font-size: 14px;
+    margin-right: 8px;
+    outline: none;
+    transition: background-color 0.2s;
+    color: #050505;
+}
+
+.input-field:focus {
+    background-color: #e9ecef;
+}
+
+.input-field::placeholder {
+    color: #606770;
+}
+
+.send-button {
+    background-color: #1877f2;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.send-button:hover {
+    background-color: #166fe5;
+}
+
 .flex{
     display: flex;
-    gap:4px;
+    gap: 4px;
+    align-items: center;
 }
+
 .margin-left{
     margin-left: 4px;
 }
